@@ -8,9 +8,9 @@ const quickLinks = [
   { href: '/resources', label: 'Toolkit' },
 ];
 
-// Rendered on demand on purpose: with a static 404.html the Pages emulator
-// answers unknown URLs with an empty body.
-export const prerender = false;
+// Must be a static file: without 404.html Cloudflare Pages answers unknown
+// addresses with the home page and status 200.
+export const prerender = true;
 ---
 
 <Layout

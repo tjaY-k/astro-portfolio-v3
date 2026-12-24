@@ -14,7 +14,7 @@ const SITE_URL = 'https://konstantinlaptev.pro';
 export default defineConfig({
   output: 'server',
   // sharp cannot run on Cloudflare, so images are optimised at build time.
-  // This only applies to prerendered pages: every page except the 404.
+  // This only applies to prerendered pages: all of them, the 404 included.
   adapter: cloudflare({ imageService: 'compile' }),
   // Keeps /projects as the address instead of redirecting to /projects/.
   build: { format: 'file' },

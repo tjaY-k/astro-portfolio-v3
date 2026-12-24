@@ -1,6 +1,6 @@
 ---
 title: "Dubai World Cup"
-description: "Three consecutive editions of the world's richest race day — a 103-megapixel LED canvas, run end to end in 10-bit HDR."
+description: "Three consecutive editions of Dubai's flagship race day — a 103-megapixel LED canvas, run end to end in 10-bit HDR."
 slug: dubai-world-cup-2025
 pubDate: 2026-01-01
 year: 2026

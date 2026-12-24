@@ -1,6 +1,6 @@
 ---
 title: "Monaco Grand Prix Gala Dinner"
-description: "Projection-mapped visuals for the official gala dinner of the Formula 1 Monaco Grand Prix weekend."
+description: "Projection-mapped visuals for the gala dinner staged around the Formula 1 Monaco Grand Prix."
 slug: monaco-gp-gala-dinner-2019
 pubDate: 2019-01-01
 year: 2019

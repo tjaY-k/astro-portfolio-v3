@@ -7,6 +7,8 @@ import ResourceItem from '@/components/shared/ResourceItem.astro';
 const currentBooks = await getCollection('books');
 const techStack = await getCollection('techStack');
 const desktopSetup = await getCollection('desktopSetup');
+
+export const prerender = true;
 ---
 
 <Layout
@@ -114,7 +116,7 @@ const desktopSetup = await getCollection('desktopSetup');
           <div class='group border border-border rounded-3xl p-8 hover:border-primary transition-all duration-300'>
             <img src='/logos/Certs/disguise.png' alt='disguise Certified Operator' class='w-24 h-24 mx-auto mb-6 object-contain' />
             <h3 class='text-xl font-semibold mb-2 text-center'>disguise Certified Operator</h3>
-            <p class='text-sm text-muted-foreground text-center'>Official operator certification for disguise (d3) — 7+ years running it on live shows.</p>
+            <p class='text-sm text-muted-foreground text-center'>Official operator certification for disguise (d3) — 8 years running it on live shows.</p>
           </div>
 
           <div class='group border border-border rounded-3xl p-8 hover:border-primary transition-all duration-300'>

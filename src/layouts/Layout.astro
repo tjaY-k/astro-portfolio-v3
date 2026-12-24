@@ -50,7 +50,13 @@ const {
 const pageTitle = title;
 const openGraphTitle = ogTitle || pageTitle;
 const openGraphDescription = ogDescription || description;
-const canonicalUrl = canonical || Astro.url;
+// Built from SITE_URL, not the request host, so a preview or the old pages.dev
+// address never declares itself canonical. Prerendered paths end in .html.
+const pagePath = Astro.url.pathname
+  .replace(/(\/index)?\.html$/, '')
+  .replace(/\/+$/, '');
+const pageUrl = `${siteUrl}${pagePath || '/'}`;
+const canonicalUrl = canonical || pageUrl;
 const defaultOgImage = `${siteUrl}/opengraph.png`;
 const isDefaultOgImage = image === defaultOgImage;
 ---
@@ -61,7 +67,6 @@ const isDefaultOgImage = image === defaultOgImage;
     <meta charset='UTF-8' />
     <meta name='viewport' content='width=device-width' />
     <link rel='icon' type='image/png' href='/favicon-96x96.png' sizes='96x96' />
-    <link rel='icon' type='image/svg+xml' href='/favicon.svg' />
     <link rel='shortcut icon' href='/favicon.ico' />
     <link rel='apple-touch-icon' sizes='180x180' href='/apple-touch-icon.png' />
     <meta name='apple-mobile-web-app-title' content='Konstantin Laptev' />
@@ -79,7 +84,7 @@ const isDefaultOgImage = image === defaultOgImage;
     <!-- Open Graph / Facebook -->
     <meta property='og:type' content={type} />
     <meta property='og:locale' content='en_US' />
-    <meta property='og:url' content={Astro.url} />
+    <meta property='og:url' content={pageUrl} />
     <meta property='og:title' content={openGraphTitle} />
     <meta property='og:description' content={openGraphDescription} />
     <meta property='og:image' content={image} />
@@ -138,7 +143,7 @@ const isDefaultOgImage = image === defaultOgImage;
             jobTitle: siteConfig.title,
             address: {
               '@type': 'PostalAddress',
-              addressCountry: 'UAE',
+              addressCountry: 'AE',
               addressLocality: 'Dubai',
             },
             knowsAbout: [
@@ -159,7 +164,7 @@ const isDefaultOgImage = image === defaultOgImage;
           type === 'article' && publishedTime
             ? {
                 '@type': 'Article',
-                '@id': `${Astro.url}#article`,
+                '@id': `${pageUrl}#article`,
                 headline: openGraphTitle,
                 description: openGraphDescription,
                 image: image,
@@ -173,7 +178,7 @@ const isDefaultOgImage = image === defaultOgImage;
                 },
                 mainEntityOfPage: {
                   '@type': 'WebPage',
-                  '@id': Astro.url,
+                  '@id': pageUrl,
                 },
                 ...(keywords && keywords.length > 0 && {
                   keywords: keywords.join(', '),
@@ -182,8 +187,8 @@ const isDefaultOgImage = image === defaultOgImage;
               }
             : {
                 '@type': 'WebPage',
-                '@id': `${Astro.url}#webpage`,
-                url: Astro.url,
+                '@id': `${pageUrl}#webpage`,
+                url: pageUrl,
                 name: openGraphTitle,
                 description: openGraphDescription,
                 isPartOf: {
@@ -199,7 +204,7 @@ const isDefaultOgImage = image === defaultOgImage;
             ? [
                 {
                   '@type': 'BreadcrumbList',
-                  '@id': `${canonical || Astro.url}#breadcrumb`,
+                  '@id': `${canonicalUrl}#breadcrumb`,
                   itemListElement: breadcrumbs.map((crumb, idx) => ({
                     '@type': 'ListItem',
                     position: idx + 1,
@@ -248,7 +253,7 @@ const isDefaultOgImage = image === defaultOgImage;
     </script>
 
     <!-- Google Tag Manager - Deferred Loading -->
-    <script is:inline define:vars={{ GTM_ID }}>
+    {GTM_ID && <script is:inline define:vars={{ GTM_ID }}>
       function loadGTM() {
         if (window.gtmLoaded) return;
         window.gtmLoaded = true;
@@ -284,18 +289,18 @@ const isDefaultOgImage = image === defaultOgImage;
           });
         },
       );
-    </script>
+    </script>}
     <!-- End Google Tag Manager -->
   </head>
   <body>
     <!-- Google Tag Manager (noscript) -->
-    <noscript
+    {GTM_ID && <noscript
       ><iframe
         src={`https://www.googletagmanager.com/ns.html?id=${GTM_ID}`}
         height='0'
         width='0'
         style='display:none;visibility:hidden'></iframe></noscript
-    >
+    >}
     <!-- End Google Tag Manager (noscript) -->
     <BackgroundArt />
     <Navbar />
@@ -317,7 +322,7 @@ const isDefaultOgImage = image === defaultOgImage;
     <script>
       // Close open dialogs when Astro starts a navigation (link click detected by router).
       document.addEventListener('astro:before-preparation', () => {
-        document.querySelectorAll('dialog[open]').forEach((dialog) => {
+        document.querySelectorAll<HTMLDialogElement>('dialog[open]').forEach((dialog) => {
           try { dialog.close(); } catch (e) {}
         });
       });
@@ -326,9 +331,9 @@ const isDefaultOgImage = image === defaultOgImage;
       // If a modal is open (making background inert), force-close it so the nav click can proceed.
       // This helps in cases where the inert state blocks normal activation of persistent nav links.
       document.addEventListener('click', (e) => {
-        const link = e.target.closest && e.target.closest('a[href]');
+        const link = e.target instanceof Element && e.target.closest('a[href]');
         if (link) {
-          const openDialogs = document.querySelectorAll('dialog[open]');
+          const openDialogs = document.querySelectorAll<HTMLDialogElement>('dialog[open]');
           if (openDialogs.length) {
             openDialogs.forEach((d) => {
               try { d.close(); } catch (err) {}

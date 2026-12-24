@@ -13,7 +13,12 @@ const SITE_URL = 'https://konstantinlaptev.pro';
 // https://astro.build/config
 export default defineConfig({
   output: 'server',
-  adapter: cloudflare(),
+  // sharp cannot run on Cloudflare, so images are optimised at build time.
+  // This only applies to prerendered pages: every page except the 404.
+  adapter: cloudflare({ imageService: 'compile' }),
+  // Keeps /projects as the address instead of redirecting to /projects/.
+  build: { format: 'file' },
+  trailingSlash: 'never',
   site: SITE_URL,
   experimental: {
     fonts: [

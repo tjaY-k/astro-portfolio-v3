@@ -36,6 +36,8 @@ const contactMethods = [
     external: true,
   },
 ];
+
+export const prerender = true;
 ---
 
 <Layout
@@ -78,13 +80,17 @@ const contactMethods = [
       >
         <button
           id='form-tab-btn'
-          class='tab-button active px-6 py-3 rounded-md text-sm font-medium transition-all'
+          type='button'
+          aria-pressed='true'
+          class='px-6 py-3 rounded-md text-sm font-medium transition-all aria-pressed:bg-primary aria-pressed:text-primary-foreground'
         >
           Contact Form
         </button>
         <button
           id='calendly-tab-btn'
-          class='tab-button px-6 py-3 rounded-md text-sm font-medium transition-all'
+          type='button'
+          aria-pressed='false'
+          class='px-6 py-3 rounded-md text-sm font-medium transition-all aria-pressed:bg-primary aria-pressed:text-primary-foreground'
         >
           Schedule a Call
         </button>
@@ -264,15 +270,15 @@ const contactMethods = [
         formTabBtn.addEventListener('click', () => {
           formTab.classList.remove('hidden');
           calendlyTab.classList.add('hidden');
-          formTabBtn.classList.add('active');
-          calendlyTabBtn.classList.remove('active');
+          formTabBtn.setAttribute('aria-pressed', 'true');
+          calendlyTabBtn.setAttribute('aria-pressed', 'false');
         });
 
         calendlyTabBtn.addEventListener('click', () => {
           formTab.classList.add('hidden');
           calendlyTab.classList.remove('hidden');
-          formTabBtn.classList.remove('active');
-          calendlyTabBtn.classList.add('active');
+          formTabBtn.setAttribute('aria-pressed', 'false');
+          calendlyTabBtn.setAttribute('aria-pressed', 'true');
         });
       }
 

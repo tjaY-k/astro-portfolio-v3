@@ -46,7 +46,7 @@ const projectsWithContent = await Promise.all(
       class='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 auto-rows-[300px]'
     >
       {
-        projectsWithContent.map(({ project }, index) => {
+        projectsWithContent.map(({ project, Content }, index) => {
           // Define grid spans for masonry effect
           const getGridClass = (i: number) => {
             const patterns = [
@@ -104,7 +104,12 @@ const projectsWithContent = await Promise.all(
                   )}
                 </div>
 
-                <div class='flex items-center gap-2 text-white font-medium pt-2 drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]'>
+                <button
+                  type='button'
+                  aria-haspopup='dialog'
+                  aria-label={`View details: ${project.data.title}`}
+                  class='flex items-center gap-2 text-white font-medium pt-2 drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)] cursor-pointer outline-none after:absolute after:inset-0 focus-visible:after:ring-2 focus-visible:after:ring-inset focus-visible:after:ring-secondary after:rounded-xl'
+                >
                   <span>View Details</span>
                   <svg
                     class='w-4 h-4 group-hover:translate-x-1 transition-transform'
@@ -119,8 +124,9 @@ const projectsWithContent = await Promise.all(
                       d='M17 8l4 4m0 0l-4 4m4-4H3'
                     />
                   </svg>
-                </div>
+                </button>
               </div>
+              <template id={`project-body-${project.id}`}><Content /></template>
             </article>
           );
         })
@@ -143,6 +149,7 @@ const projectsWithContent = await Promise.all(
 <!-- Modal -->
 <dialog
   id='project-modal'
+  aria-labelledby='project-modal-title'
   class='backdrop:bg-background/80 backdrop:backdrop-blur-sm bg-card border border-border/50 rounded-2xl max-w-3xl w-full p-0 shadow-2xl m-auto'
 >
   <div
@@ -163,7 +170,6 @@ const projectsWithContent = await Promise.all(
       id="videoFrameHome"
       class="w-full h-full"
       title="Project video"
-      frameborder="0"
       referrerpolicy="strict-origin-when-cross-origin"
       allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
       allowfullscreen></iframe>
@@ -172,7 +178,7 @@ const projectsWithContent = await Promise.all(
 
 <script
   define:vars={{
-    projectsData: projectsWithContent.map(({ project, Content }) => ({
+    projectsData: projectsWithContent.map(({ project }) => ({
       id: project.id,
       title: project.data.title,
       tech: project.data.tech,
@@ -185,7 +191,6 @@ const projectsWithContent = await Promise.all(
       video_url: project.data.video_url,
       made_at: project.data.made_at,
       year: project.data.year,
-      body: project.body,
     })),
   }}
 >
@@ -197,12 +202,15 @@ const projectsWithContent = await Promise.all(
     if (!modal || !modalContent) return;
 
     projectCards.forEach((card) => {
+      // Init runs on load and again on astro:page-load; bind each card once, and
+      // only from the script instance that actually knows this project.
+      if (card.dataset.bound || !projectsData.some((p) => p.id === card.dataset.projectId)) return;
+      card.dataset.bound = 'true';
       card.addEventListener('click', () => {
         const projectId = card.getAttribute('data-project-id');
         const project = projectsData.find((p) => p.id === projectId);
 
         if (!project) return;
-        // console.log('🔍 Project in modal:', project.title, '| video_url =', project.video_url);   // ← добавлено для отладки
 
         // Build modal content
         const linksHtml = `
@@ -278,7 +286,7 @@ const projectsWithContent = await Promise.all(
         `;
 
         modalContent.innerHTML = `
-          <button onclick="document.getElementById('project-modal').close()" 
+          <button onclick="document.getElementById('project-modal').close()" type="button" aria-label="Close project details"
             class="absolute top-4 right-4 z-10 p-2 rounded-full bg-background/80 backdrop-blur-sm border border-border hover:bg-muted transition-colors">
             <svg class="w-6 h-6 text-foreground" fill="none" viewBox="0 0 24 24" stroke="currentColor">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
@@ -303,10 +311,10 @@ const projectsWithContent = await Promise.all(
 
           <div class="p-8 space-y-6">
             <div>
-              <h2 class="text-4xl font-bold text-foreground mb-2">${project.title}</h2>
+              <h2 id="project-modal-title" class="text-4xl font-bold text-foreground mb-2">${project.title}</h2>
               ${project.made_at ? `<p class="text-muted-foreground mb-4">${project.made_at} • ${project.year}</p>` : ''}
-              <div class="text-muted-foreground text-lg leading-relaxed prose prose-lg dark:prose-invert max-w-none">
-                ${project.body}
+              <div class="text-muted-foreground text-lg leading-relaxed space-y-4 [&_a]:underline [&_a]:underline-offset-4">
+                ${document.getElementById(`project-body-${project.id}`)?.innerHTML ?? ''}
               </div>
             </div>
 

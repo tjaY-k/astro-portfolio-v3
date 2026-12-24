@@ -7,6 +7,10 @@ const quickLinks = [
   { href: '/#work', label: 'Experience' },
   { href: '/resources', label: 'Toolkit' },
 ];
+
+// Rendered on demand on purpose: with a static 404.html the Pages emulator
+// answers unknown URLs with an empty body.
+export const prerender = false;
 ---
 
 <Layout

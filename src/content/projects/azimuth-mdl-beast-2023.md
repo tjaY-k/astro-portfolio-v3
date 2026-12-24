@@ -5,7 +5,7 @@ slug: azimuth-mdl-beast-2023
 pubDate: 2023-01-01
 year: 2023
 featured: true
-order: 6
+order: 7
 cover_image: /projects/covers/azimuth-mdl-beast.jpg
 image_credit: "Image: Notch"
 tech: ["disguise", "Projection Mapping", "Desert Production", "UNESCO Site", "Festival"]

@@ -71,7 +71,7 @@ const projectsWithContent = await Promise.all(
               {project.data.cover_image ? (
                 <div class='absolute inset-0 overflow-hidden'>
                   <img
-                    src={project.data.cover_image}
+                    src={project.data.card_image ?? project.data.cover_image}
                     alt={project.data.title}
                     class='w-full h-full object-cover group-hover:scale-110 transition-transform duration-700'
                     loading='lazy'

@@ -4,8 +4,10 @@ description: "Designed the Master Control Room and led its team: six rooms feedi
 slug: un-water-conference-2026
 pubDate: 2026-12-08
 year: 2026
-featured: false
+featured: true
+order: 4
 cover_image: /projects/covers/un-water-conference.jpg
+card_image: /projects/covers/un-water-conference-card.jpg
 image_credit: "Diagram: simplified signal flow"
 tech: ["Master Control Room", "Signal Routing", "Ross Ultrix", "12G-SDI over Fibre", "Analog Way", "Dante", "NDI", "Multilingual Audio"]
 made_at: 'MediaPro International LLC'

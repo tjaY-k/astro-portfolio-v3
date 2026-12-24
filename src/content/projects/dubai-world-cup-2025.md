@@ -5,7 +5,7 @@ slug: dubai-world-cup-2025
 pubDate: 2026-01-01
 year: 2026
 featured: true
-order: 5
+order: 6
 cover_image: /projects/covers/dubai-world-cup.jpg
 image_credit: "Image: Dubai Racing Club"
 tech: ["Video Operations", "Broadcast", "LED Screens", "HDR — 10-bit HLG Rec.2020", "Live Production", "Sports"]

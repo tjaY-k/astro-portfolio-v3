@@ -5,7 +5,7 @@ slug: fifa-world-cup-2018
 pubDate: 2018-01-01
 year: 2018
 featured: true
-order: 7
+order: 8
 cover_image: /projects/covers/fifa-world-cup-2018.jpg
 image_credit: "Image: Konstantin Laptev"
 tech: ["Broadcast", "Stadium Infrastructure", "Infotainment", "FIFA Standards", "CATV"]

@@ -76,6 +76,9 @@ const projects = defineCollection({
     app_store: z.string().url().optional(),
     google_play: z.string().url().optional(),
     cover_image: z.string().optional(),
+    // Optional replacement for the home page card, where the title sits on top
+    // of the image: use it when the cover itself contains text.
+    card_image: z.string().optional(),
     // Where the cover image came from. Attribution only — it records the source,
     // it does not by itself grant a licence to publish the image.
     image_credit: z.string().optional(),

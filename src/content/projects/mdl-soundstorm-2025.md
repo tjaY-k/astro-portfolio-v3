@@ -5,7 +5,7 @@ slug: mdl-soundstorm-2025
 pubDate: 2025-01-01
 year: 2025
 featured: true
-order: 4
+order: 5
 cover_image: /projects/covers/mdl-soundstorm.jpg
 image_credit: "Image: Konstantin Laptev"
 tech: ["disguise", "Media Servers", "LED Screens", "Video Distribution", "Festival Infrastructure"]

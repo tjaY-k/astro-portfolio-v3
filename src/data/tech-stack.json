@@ -10,14 +10,14 @@
     "id": "blender",
     "name": "Blender",
     "image": "/logos/blender.png",
-    "description": "3D modeling and animation for pre-visualization and content creation.",
+    "description": "3D modelling and animation for pre-visualisation and content.",
     "link": "https://www.blender.org"
   },
   {
     "id": "mapping-matter",
     "name": "Mapping Matter",
     "image": "/logos/mappingMatter.png",
-    "description": "Specialized software for precise projection mapping and surface calibration.",
+    "description": "Projection planning on a 3D model: projector positions, brightness and pixel density. Used for One Za’abeel and Noor Riyadh.",
     "link": "https://www.disguise.one/en/products/mapping-matter"
   }
 ]

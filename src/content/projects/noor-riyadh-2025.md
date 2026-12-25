@@ -1,6 +1,6 @@
 ---
 title: "Noor Riyadh"
-description: "A Guinness World Records projection on KAFD Metro Station, one of seven sites under my technical direction at the world's largest light art festival."
+description: "A Guinness World Records projection on KAFD Metro Station, one of seven festival sites under my technical direction."
 slug: noor-riyadh-2025
 pubDate: 2025-01-01
 year: 2025

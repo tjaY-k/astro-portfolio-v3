@@ -5,6 +5,7 @@ role: 'Video Technical Manager & Senior disguise Operator'
 period: 'October 2021 – Present'  
 order: 1  
 ---  
-- Led video technical management for diverse projects, including projection mapping, media server programming, and onsite production for large-scale events.  
-- Managed end-to-end video operations for high-profile events such as the One Za'abeel Grand Opening (230-metre projection, three Guinness World Records), MDLBEAST Soundstorm, the Formula 1 Saudi Arabian Grand Prix, the Dubai World Cup, and Noor Riyadh 2025.  
-- Optimized equipment configuration, crew coordination, and technical workflows to deliver immersive visual experiences on time and within budget.
+- Lead video technical management for large-scale events: projection mapping, media server programming, control rooms and onsite production.  
+- Design, lead and program Master Control Rooms, including MDLBEAST Soundstorm, the WTO Ministerial Conference and the UN Water Conference.  
+- Deliver projection and media server work on the One Za’abeel Grand Opening (three Guinness World Records), Noor Riyadh, the Formula 1 Saudi Arabian Grand Prix and the Dubai World Cup.  
+- Plan equipment, crew and technical workflows to deliver on time and within budget.

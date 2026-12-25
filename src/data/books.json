@@ -12,7 +12,7 @@
     "title": "Pixera",
     "author": "Certified",
     "image": "/logos/pixera.png",
-    "description": "Advanced media server for complex shows, virtual production and immersive installations.",
+    "description": "Media server for live shows, virtual production and installations.",
     "link": "https://www.pixera.one"
   },
   {
@@ -20,7 +20,7 @@
     "title": "Resolume Arena",
     "author": "VJ & Live Mixing",
     "image": "/logos/resolume.png",
-    "description": "Real-time video mixing and VJ software for live performances and large events.",
+    "description": "Real-time video mixing and VJ software.",
     "link": "https://resolume.com"
   },
   {
@@ -28,7 +28,7 @@
     "title": "MadMapper",
     "author": "Projection Mapping",
     "image": "/logos/madmapper.png",
-    "description": "Powerful mapping software for LED bars, projection surfaces and creative installations.",
+    "description": "Mapping software for LED bars and projection. Used on the Russian Student Spring opening ceremony.",
     "link": "https://madmapper.com"
   }
 ]

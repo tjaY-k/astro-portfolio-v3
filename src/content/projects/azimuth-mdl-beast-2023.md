@@ -1,6 +1,6 @@
 ---
 title: "AZIMUTH AlUla, amplified by MDLBEAST"
-description: "Dusk-till-dawn projection mapping among 6th-century BC ruins in AlUla — Saudi Arabia's first UNESCO World Heritage Site."
+description: "Dusk-till-dawn projection mapping on the cliffs of AlUla, with visiting artists’ VJs connected into the same video system."
 slug: azimuth-mdl-beast-2023
 pubDate: 2023-01-01
 year: 2023
@@ -14,4 +14,10 @@ location: 'AlUla, Saudi Arabia'
 external_link: "https://www.notch.one/portfolio/azimuth-al-ula-2022/"
 ---
 
-Directed video technical management, projection mapping, and disguise programming for AZIMUTH, a two-day desert music festival staged in AlUla, Saudi Arabia — grounds that form the country's first UNESCO World Heritage Site, surrounded by historical ruins dating to the 6th century BC. The festival runs from dusk until dawn. Creative visuals were developed by FRAY Studio with Cassius Creative using Notch, with over 20 unique real-time looks designed to respond live to music, lighting and stage action — requiring playback infrastructure that could run flexibly for undefined durations through the night.
+Technical lead for video at AZIMUTH, a two-day desert music festival in AlUla, Saudi Arabia, covering projection mapping and disguise programming.
+
+The projection surface was the rock itself: natural cliffs instead of a building or a screen. That made it an unusual setup for visiting artists, so the job included connecting their VJs into the system.
+
+The festival runs from dusk until dawn. FRAY Studio and Cassius Creative built more than 20 real-time looks in Notch that respond to music, lighting and stage action, so playback had to run for undefined durations through the night.
+
+AlUla is home to the country's first UNESCO World Heritage Site, with ruins dating to the 6th century BC.

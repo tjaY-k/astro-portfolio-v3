@@ -28,11 +28,11 @@ export const siteConfig: SiteConfig = {
   title: 'Video Technical Manager & Senior disguise Operator',
   url: 'https://konstantinlaptev.pro',
   description:
-    'Video Technical Manager and disguise Certified Operator based in Dubai. Nineteen years in broadcast and live production — projection mapping, media server programming and site-wide video systems for Formula 1, Noor Riyadh and MDLBEAST Soundstorm.',
+    'Video Technical Manager and disguise Certified Operator based in Dubai. Projection mapping, media servers and control rooms for Formula 1, the UN Water Conference, Noor Riyadh and MDLBEAST Soundstorm.',
   tagline: 'Video Technical Manager & Senior disguise Operator',
-  specialisms: 'Media Server Operations · Projection Mapping · Site-Wide Video Systems',
+  specialisms: 'Media Server Programming · Projection Mapping · Site-Wide Video Systems',
   authorDescription:
-    "I plan and run the video systems behind large-scale live events — projection mapping, media server programming, site-wide signal distribution — from the first 3D scan to the final show. Nineteen years in video: eleven in broadcast, and since 2018 Formula 1, Noor Riyadh, MDLBEAST Soundstorm and a three-record projection on One Za’abeel.",
+    "I design and run video systems for large live events: projection mapping, media servers, control rooms and site-wide signal distribution. Recent work includes the Master Control Room for the 2026 UN Water Conference, four Formula 1 Grands Prix in Jeddah and a three-record projection on One Za’abeel. Nineteen years in the industry, the first eleven in broadcast.",
   avatar: aboutImage,
   profileImage: profileImage,
   location: 'Dubai, UAE',

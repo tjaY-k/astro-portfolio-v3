@@ -82,26 +82,21 @@ const projectsWithContent = await Promise.all(
                 <div class='absolute inset-0 overflow-hidden bg-linear-to-br from-primary/20 to-secondary/20' />
               )}
 
-              <div class='relative h-full flex flex-col justify-end p-6 space-y-4'>
+              <div class='relative h-full flex flex-col justify-end p-6 space-y-3'>
                 <h3 class='text-2xl font-bold text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.8)] group-hover:text-primary-foreground dark:group-hover:text-primary transition-colors first-letter-color'>
                   {project.data.title}
                 </h3>
 
-                <p class='text-white/90 leading-relaxed line-clamp-2 drop-shadow-[0_2px_6px_rgba(0,0,0,0.8)]'>
-                  {project.data.made_at}
+                <p class='text-white/90 text-sm leading-snug max-w-xl line-clamp-4 drop-shadow-[0_2px_6px_rgba(0,0,0,0.8)]'>
+                  {project.data.description}
                 </p>
 
                 <div class='flex flex-wrap gap-2'>
-                  {project.data.tech.slice(0, 3).map((tech) => (
+                  {project.data.tech.slice(0, 2).map((tech) => (
                     <span class='px-3 py-1 bg-white/20 text-white rounded-full text-xs font-medium border border-white/30 backdrop-blur-sm'>
                       {tech}
                     </span>
                   ))}
-                  {project.data.tech.length > 3 && (
-                    <span class='px-3 py-1 bg-white/20 text-white/80 rounded-full text-xs font-medium backdrop-blur-sm'>
-                      +{project.data.tech.length - 3}
-                    </span>
-                  )}
                 </div>
 
                 <button

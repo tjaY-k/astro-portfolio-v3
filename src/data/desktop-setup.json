@@ -3,63 +3,63 @@
     "id": "panasonic-projectors",
     "name": "Panasonic Projectors",
     "image": "/logos/panasonic.png",
-    "description": "High-brightness projectors. Deployed on major projection mapping projects, including the world's longest media facade projection — 165 units across 230 metres of One Za’abeel.",
+    "description": "High-brightness projectors: 165 units on One Za’abeel and 124 at Noor Riyadh.",
     "link": "https://connect.na.panasonic.com/ppnda/projectors"
   },
   {
     "id": "christie-projectors",
     "name": "Christie Projectors",
     "image": "/logos/christie.png",
-    "description": "High-lumen projectors. Used for demanding large-scale projection mapping and permanent stadium installations requiring exceptional brightness and reliability.",
+    "description": "High-brightness projectors for large-scale projection mapping.",
     "link": "https://www.christiedigital.com/products/projectors/all-projectors/"
   },
   {
     "id": "epson-projectors",
     "name": "Epson Projectors",
     "image": "/logos/epson.png",
-    "description": "Reliable and cost-effective solution for large-scale projection mapping, corporate events and permanent installations.",
+    "description": "Projectors for corporate events, projection mapping and permanent installations.",
     "link": "https://epson.com/For-Work/Projectors/c/w3"
   },
   {
     "id": "novastar",
     "name": "NovaStar LED Control Systems",
     "image": "/logos/novastar.png",
-    "description": "LED processors and control systems. Power reliable large-format LED video walls at major festivals and events with audiences exceeding 100,000 people.",
+    "description": "LED processors and control systems for large-format LED screens.",
     "link": "https://www.novastar.tech"
   },
   {
     "id": "analog-way-aquilon",
     "name": "Analog Way Aquilon",
     "image": "/logos/analogway.png",
-    "description": "High-end video processors. Enable seamless signal management, precise multi-screen synchronization, and complex routing in live production environments.",
+    "description": "Multi-screen presentation system and video processor. Used in the Master Control Room of the UN Water Conference.",
     "link": "https://www.analogway.com/"
   },
   {
     "id": "barco-e2",
     "name": "Barco E2",
     "image": "/logos/barco.png",
-    "description": "Vision mixer and video processor. Serves as a core backbone for complex live broadcasts and large-scale international events.",
+    "description": "Screen management system and presentation switcher for multi-screen live events.",
     "link": "https://www.barco.com/en/product/e2-gen-2"
   },
   {
     "id": "ross-ultrix",
     "name": "Ross Ultrix",
     "image": "/logos/ross.png",
-    "description": "Advanced routing and vision mixing system. Trusted in professional broadcast environments and large-scale live productions.",
+    "description": "Router in the Master Control Rooms I designed and programmed for MDLBEAST Soundstorm, the WTO Ministerial Conference and the UN Water Conference.",
     "link": "https://www.rossvideo.com/products/routing-systems/ultrix/"
   },
   {
     "id": "broadcast-cameras",
     "name": "Broadcast Video Equipment",
     "image": "/logos/broadcast-video-equipment.svg",
-    "description": "Professional broadcast video equipment including cameras, replay systems, encoders and monitoring solutions. Used on live sports, concerts, television productions and large-scale events.",
+    "description": "Cameras, replay systems, encoders and monitoring for live sport, concerts and television.",
     "link": "#"
   },
   {
     "id": "managed-network",
     "name": "Managed Network Infrastructure",
     "image": "/logos/managed-network.svg",
-    "description": "Site-wide managed network infrastructure. Ensures stable, low-latency communication between media servers, processors, and control systems during live events.",
+    "description": "Managed networks linking media servers, processors and control systems across a site.",
     "link": "#"
   }
 ]

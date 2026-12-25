@@ -15,9 +15,9 @@ location: 'Abu Dhabi, UAE'
 external_link: "https://www.un.org/sustainabledevelopment/blog/2026/12/closing-press-release-2026-un-water-conference/"
 ---
 
-Designed the video core of the Master Control Room for the 2026 UN Water Conference at ADNEC, Abu Dhabi (8–10 December 2026), then configured it on site and led the MCR team through the conference days.
+Designed the video core of the Master Control Room for the 2026 UN Water Conference at ADNEC, Abu Dhabi (8–10 December 2026), then programmed the Ross Ultrix router, configured the system on site and led the MCR team through the conference days.
 
-The MCR sat between six rooms — the plenary, the interactive dialogues, the press briefing room, two special event rooms and the SDG Media Zone — and everyone who needed their signal: UN Web TV, the media centre, overflow, recording and screens across the venue. Its core was a 144×144 Ross Ultrix FR5 router, with 12G-SDI carried over fibre and an Analog Way Aquilon RS6 for processing.
+The MCR sat between six rooms — the plenary, the interactive dialogues, the press briefing room, two special event rooms and the SDG Media Zone — and everyone who needed their signal: UN Web TV, the media centre, overflow, recording and screens across the venue. Its core was a 144×144 Ultrix FR5, with 12G-SDI carried over fibre and an Analog Way Aquilon RS6 for processing.
 
 The main feeds carried seven audio tracks each: the floor sound and interpretation into the six official UN languages, delivered over Dante and embedded into the video. When the track order changed three days before opening, the test signals and documentation were reworked within a day.
 
